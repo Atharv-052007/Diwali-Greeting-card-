@@ -1,21 +1,22 @@
 # 🪔 Animated Diwali Greeting Card
 
-A beautiful, interactive Diwali greeting card web application with stunning animations, fireworks, and personalized wishes.
+A stunning, interactive Diwali greeting card web application featuring mesmerizing animations, dynamic fireworks, and personalized wishes with a modern purple-blue gradient theme.
 
-![Diwali Card](https://img.shields.io/badge/Festival-Diwali-orange?style=for-the-badge)
+![Diwali Card](https://img.shields.io/badge/Festival-Diwali-purple?style=for-the-badge)
 ![React](https://img.shields.io/badge/React-18.3.1-61dafb?style=for-the-badge&logo=react)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.5.3-3178c6?style=for-the-badge&logo=typescript)
 ![Vite](https://img.shields.io/badge/Vite-7.1.11-646cff?style=for-the-badge&logo=vite)
 
 ## ✨ Features
 
-- 🎴 **3-Page Foldable Card Animation** - Beautiful book-opening animation inspired by traditional greeting cards
-- 🎆 **Dynamic Fireworks Display** - Canvas-based fireworks with realistic physics simulation
-- 🎵 **Looping Audio** - Festive Diwali music and firecracker sound effects
-- 🎲 **Random Wishes** - 10 unique Diwali greetings displayed randomly
-- 📱 **Fully Responsive** - Optimized for all devices from mobile (320px) to 4K displays
-- 🎨 **Festive Animations** - Firecracker bursts, flame animations, and sparkling effects
-- 🔗 **Social Media Integration** - Quick links to GitHub, Instagram, and LinkedIn
+- 🎴 **3-Page Foldable Card Animation** - Elegant book-opening animation with purple-blue gradient theme
+- 🎆 **Dynamic Fireworks Display** - Canvas-based fireworks with realistic physics and vibrant colors
+- 🎵 **Looping Audio** - Festive Diwali music and immersive firecracker sound effects
+- 🎲 **Random Wishes** - 10 unique Diwali greetings displayed randomly on each card open
+- 📱 **Fully Responsive** - Perfectly optimized for all devices from mobile (320px) to 4K displays
+- 🎨 **Modern Design** - Unique purple-cyan-indigo color scheme with floating sparkle animations
+- ⚡ **Smooth Animations** - Bounce, spin, pulse, and float effects for an engaging experience
+- 🔗 **Social Media Integration** - Quick access buttons with gradient styling
 
 ## 🚀 Quick Start
 
@@ -112,13 +113,12 @@ diwali-greeting-card/
 
 This project is open source and available under the [MIT License](LICENSE).
 
-## 👨‍💻 Author
+## 👨‍💻 Created By
 
-**Prathamesh Bhujbal**
+**Atharv Chougule**
 
-- GitHub: [@psb-001](https://github.com/psb-001)
-- Instagram: [@pratham01012007](https://www.instagram.com/pratham01012007)
-- LinkedIn: [prathamesh-bhujbal-psb](https://www.linkedin.com/in/prathamesh-bhujbal-psb)
+- GitHub: [@Atharv-052007](https://github.com/Atharv-052007)
+- Instagram: [@atharv_8577](https://www.instagram.com/atharv_8577/)
 
 ## 🙏 Acknowledgments
 
